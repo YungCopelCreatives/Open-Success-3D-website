@@ -1,0 +1,8 @@
+{
+  "name": "Open Success 3D Website",
+  "description": "An interactive 3D website and digital showcase for Open Success by YungCopelCreatives, featuring real-time WebGL graphics, interactive stages, product architectures, and immersive innovation showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
